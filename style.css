@@ -1,0 +1,5 @@
+body {font-family: Arial, sans-serif; margin:0; background:#111; color:#eee; text-align:center;}
+header {padding:50px; background:linear-gradient(to right,#0f0c29,#302b63,#24243e); color:white;}
+.services {display:flex; justify-content:center; gap:20px; padding:40px;}
+.card {background:#333; padding:20px; border-radius:10px; flex:1; transition:0.3s;}
+.card:hover {background:#555;}
